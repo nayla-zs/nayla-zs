@@ -9,7 +9,7 @@
 ## 👩‍💻 About Me
 -  Nama: Nayla Zahratu Sheeta
 -  Nim: 2611500220
--  Project:
+-  Hobi: Membaca Novel
 -  Asal: Tangerang
 -  Universitas Budi Luhur
 - 🎓 Mahasiswa Teknik Informatika semester 1
