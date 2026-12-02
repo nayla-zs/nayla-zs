@@ -22,11 +22,11 @@
 ## 📊 GitHub Stats
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=000000)
+![Stats](https://github-readme-stats.vercel.app/api?username=nayla-zs&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=000000)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=midnight-purple&hide_border=true&bg_color=000000)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nayla-zs&layout=compact&theme=midnight-purple&hide_border=true&bg_color=000000)
 
-![Streak](https://streak-stats.demolab.com?user=USERNAME&theme=midnight-purple&hide_border=true&background=000000)
+![Streak](https://streak-stats.demolab.com?user=nayla-zs&theme=midnight-purple&hide_border=true&background=000000)
 
 </div>
 
