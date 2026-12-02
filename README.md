@@ -11,9 +11,10 @@
 -  Nim: 2611500220
 -  Project:
 -  Asal: Tangerang
+-  Universitas Budi Luhur
 - 🎓 Mahasiswa Teknik Informatika semester 1
 - 🌱 Sedang belajar: HTML, CSS, Python
-- 🎯 Tujuan: menjadi programmer yang setiap hari ongoing
+- 🎯 Tujuan: menjadi programmer yang setiap hari ngoding
 - 🤎 Fun fact: aku suka baca novel
 
 ## 🛠️ Tech Stack
