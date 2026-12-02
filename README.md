@@ -10,7 +10,7 @@
 - 🎓 Mahasiswa Teknik Informatika semester 1
 - 🌱 Sedang belajar: HTML, CSS, Python
 - 🎯 Tujuan: menjadi programmer yang setiap hari ongoing
-- 🤎 Fun fact: auk suka brondong #awwww!
+- 🤎 Fun fact: aku suka brondong #awwww!
 
 ## 🛠️ Tech Stack
 ![HTML](https://img.shields.io/badge/HTML5-3E2723?style=for-the-badge&logo=html5&logoColor=D4AF37)
