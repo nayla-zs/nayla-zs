@@ -7,6 +7,10 @@
 </div>
 
 ## 👩‍💻 About Me
+-  Nama: Nayla Zahratu Sheeta
+-  Nim: 2611500220
+-  Project:
+-  Asal: Tangerang
 - 🎓 Mahasiswa Teknik Informatika semester 1
 - 🌱 Sedang belajar: HTML, CSS, Python
 - 🎯 Tujuan: menjadi programmer yang setiap hari ongoing
